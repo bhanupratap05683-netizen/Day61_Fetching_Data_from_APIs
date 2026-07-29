@@ -18,3 +18,5 @@ This repository contains the backend scripts for fetching, parsing, and formatti
 2. Install dependencies: `pip install -r requirements.txt`
 3. Insert your API key into the `config.py` file.
 4. Run `api_fetcher.py` to ingest the latest market data for specified tickers.
+
+## Files   
