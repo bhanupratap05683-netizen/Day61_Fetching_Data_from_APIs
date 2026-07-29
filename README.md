@@ -20,3 +20,4 @@ This repository contains the backend scripts for fetching, parsing, and formatti
 4. Run `api_fetcher.py` to ingest the latest market data for specified tickers.
 
 ## Files   
+- Day61_fetching_data_from_apis.py
